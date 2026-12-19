@@ -79,6 +79,12 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 - Live paper, researcher, and independent-citation checks (`check_paper`, `check_researcher`, `check_independent_citations`) are rate-limited per connection because each reads OpenAlex live.
 - The server stores no prompts or personal query history: [privacy policy](https://frontierresearch.co/legal/privacy).
 
+## Open Methodology & 2027 Reference Guides
+
+- [OpenAlex FWCI & h-Index Peer Benchmarks for 2027 Faculty Reviews (SciVal/InCites Alternative)](https://frontierresearch.co/blog/free-scival-incites-alternative-fwci-2027-faculty-reviews)
+- [2027 EB-1A, O-1A & NIW Independent Citation Workflow & USCIS FOIA Guide](https://frontierresearch.co/blog/law-firm-eb1a-niw-independent-citation-workflow-2027)
+- [2027 28-Subfield USCIS Citation Percentile Dataset (CC BY 4.0 CSV & JSON)](./datasets/uscis-citation-benchmarks-2027.csv)
+
 ## About
 
 Frontier is operated by O-mega Enterprise, Inc. Questions: hello@frontierresearch.co. This repository documents the hosted server; the live server runs at [frontierresearch.co/api/mcp](https://frontierresearch.co/api/mcp).
