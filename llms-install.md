@@ -1,8 +1,8 @@
-# Installing the Frontier MCP server
+# Installing the Frontier MCP Server (v1.9.0)
 
-Frontier is a hosted, remote MCP server. There is nothing to clone, build or run, and no API key.
+Frontier is a hosted, remote MCP server with 16 read-only tools for paper FWCI checks, researcher h-index and independent (co-author-excluded) citation audits, informational 2027 EB-1A/O-1A/NIW benchmarks, non-dilutive R&D grant matching, and the Frontier Breakthrough Index. There is nothing to clone, build, or run, and no API key is required.
 
-Add this to the MCP settings (for Cline: `cline_mcp_settings.json`):
+Add this to your MCP settings (for Cline: `cline_mcp_settings.json`, or Claude Code: `claude mcp add --transport http frontier https://frontierresearch.co/api/mcp`):
 
 ```json
 {
@@ -15,6 +15,6 @@ Add this to the MCP settings (for Cline: `cline_mcp_settings.json`):
 }
 ```
 
-Then check it works by calling `list_fields`, or ask: "What's new in neuroscience research this week?" (tool `latest_breakthroughs`).
+Verify the connection by calling `list_fields`, `check_citation_percentile`, or asking: "Separate independent citations from self and co-author citations for ORCID 0000-0001-9161-999X" (tool `check_independent_citations`).
 
-All seven tools are read-only. Paper and researcher checks (`check_paper`, `check_researcher`) read OpenAlex live and are limited to 30 an hour per connection.
+All 16 tools are read-only. Live OpenAlex checks (`check_paper`, `check_researcher`, `check_independent_citations`) are rate-limited per connection. Visa and USCIS benchmark tools are informational estimates only, not legal advice.
