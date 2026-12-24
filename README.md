@@ -6,7 +6,7 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 
 1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`).
 2. **What the USCIS Policy Manual says about citations, word for word** (EB-1A, EB-1B, EB-2 NIW, O-1A and requests for evidence), beside h-index figures by field from OpenAlex and national wages from the Bureau of Labor Statistics. USCIS sets no citation count, h-index or percentile, so no tool here scores a petition.
-3. **What ten other countries' talent visas ask of a researcher's papers** (UAE, Australia, UK, Japan, Taiwan, Singapore, Hong Kong, France, Saudi Arabia, Bahrain), quoted from their official pages.
+3. **What fourteen other countries ask of a researcher's papers** (UAE, Australia, UK, Japan, Taiwan, Singapore, Hong Kong, France, Saudi Arabia, Bahrain, South Korea, Austria, Slovenia, Panama), quoted from their official pages.
 4. **Free computing time for research**: who can apply to ACCESS, the NAIRR Pilot, EuroHPC, the EU AI Factories, INCITE and ALCC, how much, when and what to send, each from the programme's own page.
 5. **The Frontier Breakthrough Index**: newly published papers from top journals (Nature, Science, Cell, NEJM, The Lancet, PNAS and their families), scored 0 to 100 across evidence, impact, and novelty, updated daily.
 
@@ -35,7 +35,7 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 | `get_uscis_field_benchmark` | A field's h-index figures at three levels of output, beside what the USCIS Policy Manual says about citations | "What do researchers in Biomedical Engineering reach for h-index, and what does USCIS say about it for an EB-1A?" |
 | `get_uscis_rfe_rebuttal_guide` | The USCIS Policy Manual's sentences on citations, papers, judging, letters or a request for evidence, quoted word for word with their chapter | "Quote what the USCIS Policy Manual says about judging the work of others for an EB-1A." |
 | `get_specialty_visa_benchmarks` | h-index figures and national wages (Bureau of Labor Statistics, May 2025) for ten occupations | "What does the top tenth of AI researchers earn in the US, and what h-index do they reach?" |
-| `talent_visa_requirements` | What the talent visas of ten countries outside the United States ask of a researcher's papers, word for word from the official page, with one researcher's own figures beside it | "What does the UAE Golden visa ask of a scientist's papers, and where does ORCID 0000-0001-9161-999X stand?" |
+| `talent_visa_requirements` | What the talent visas of fourteen countries outside the United States ask of a researcher's papers, word for word from the official page, with one researcher's own figures beside it | "What does the UAE Golden visa ask of a scientist's papers, and where does ORCID 0000-0001-9161-999X stand?" |
 | `match_research_grants` | Programmes that give researchers and companies free GPU and supercomputer time, and the official pages where grants are announced (no amounts or deadlines for grants) | "Where can a US graduate student apply for free GPU time, and what do they send in?" |
 
 ### Frontier Breakthrough Index
