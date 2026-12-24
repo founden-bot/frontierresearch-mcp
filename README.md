@@ -1,18 +1,18 @@
-# Frontier MCP Server (v1.9.0, 16 Read-Only Tools)
+# Frontier MCP Server (v1.13.0, 16 Read-Only Tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
 Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
 1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`).
-2. **2027 USCIS EB-1A, O-1A, and EB-2 NIW informational benchmarks & RFE guides** (not legal advice): output-matched OpenAlex subfield h-index percentiles across 28+ subfields, BLS OEWS May 2024 90th-percentile wage anchors across 10 specialties, published USCIS Policy Manual quotes, and 8-criterion / Matter of Dhanasar checklists.
-3. **Non-dilutive R&D grant & GPU/HPC compute-credit matching**: 32 verified 2027 US/EU/global programs (SBIR/STTR, ERC, ARPA-H, NAIRR, NSF ACCESS, EuroHPC).
+2. **What the USCIS Policy Manual says about citations, word for word** (EB-1A, EB-1B, EB-2 NIW, O-1A and requests for evidence), beside h-index figures by field from OpenAlex and national wages from the Bureau of Labor Statistics. USCIS sets no citation count, h-index or percentile, so no tool here scores a petition.
+3. **Free computing time for research**: who can apply to ACCESS, the NAIRR Pilot, EuroHPC, the EU AI Factories, INCITE and ALCC, how much, when and what to send, each from the programme's own page.
 4. **The Frontier Breakthrough Index**: newly published papers from top journals (Nature, Science, Cell, NEJM, The Lancet, PNAS and their families), scored 0 to 100 across evidence, impact, and novelty, updated daily.
 
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.9.0`)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.13.0`)
 - **Open benchmark dataset (CC BY 4.0):** [frontierresearch.co/data](https://frontierresearch.co/data#uscis-benchmarks-dataset)
 
 ## All 16 Read-Only Tools
@@ -23,18 +23,18 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 | `check_paper` | Any paper's citations, field-weighted citation impact (FWCI), citation percentile, and retraction or correction status | "What is the FWCI of 10.1038/s41586-026-11174-3, and has it been retracted?" |
 | `check_researcher` | A researcher's whole publication record by ORCID iD or OpenAlex author id: papers, citations, h-index, mean FWCI, top-10% papers | "What is the h-index and mean FWCI for ORCID 0000-0001-9161-999X?" |
 | `check_independent_citations` | Sorts every citing paper into self-citations, past co-author citations, and independent citations, with citing countries, institutions, and journals | "Separate independent citations from self and co-author citations for ORCID 0000-0001-9161-999X." |
-| `check_citation_percentile` | Output-matched OpenAlex h-index peer percentile across 28+ research subfields | "What percentile is an h-index of 18 with 25 papers in Artificial Intelligence?" |
+| `check_citation_percentile` | Where an h-index stands among researchers of the same subfield with about as many papers | "Where does an h-index of 18 with 25 papers stand in Artificial Intelligence?" |
+| `check_references` | Takes a reference list and says which works cannot be found in any index, which are cited with a wrong author, year, journal or DOI, and which were retracted | "Check this reference list before I submit." |
+| `check_retraction` | Whether one paper was retracted, reinstated, corrected or put under an expression of concern, with the date and the notice | "Has 10.1111/j.1751-7176.2008.07572.x been retracted, and when?" |
+| `suggest_reviewers` | People who could peer-review a manuscript, with its authors' co-authors and colleagues left out | "Suggest reviewers for my manuscript: here are its title, abstract and the authors' ORCID iDs." |
 
-### Informational EB-1A, O-1A & EB-2 NIW Benchmarks & R&D Grants
+### Petitions and Research Grants
 | Tool | What it does | Try asking |
 |------|--------------|------------|
-| `get_uscis_field_benchmark` | 2027 OpenAlex subfield citation thresholds and USCIS Policy Manual references for EB-1A, O-1A, and EB-2 NIW | "What are the 2027 OpenAlex citation benchmarks for EB-1A in Biomedical Engineering?" |
-| `grade_eb1a_criteria` | Informational 8-criterion EB-1A/O-1A and 3-prong Matter of Dhanasar NIW readiness rubric | "Evaluate these EB-1A criteria and flag common Kazarian Step 2 RFE risks." |
-| `get_uscis_rfe_rebuttal_guide` | Published USCIS Policy Manual citations, 5-point RFE checklists, and exhibit maps | "Give me the USCIS Policy Manual checklist for an EB-1A original contributions RFE." |
-| `compare_visa_eligibility` | Side-by-side informational comparison of EB-1A, O-1A, and EB-2 NIW criteria and published USCIS filing fees | "Compare EB-1A vs O-1A vs EB-2 NIW for an AI researcher with 14 papers and 420 citations." |
-| `get_specialty_visa_benchmarks` | Role-specific OpenAlex citation percentiles and BLS OEWS May 2024 90th-percentile wage anchors across 10 technical specialties | "What are the citation and BLS 90th-percentile salary benchmarks for AI/ML engineers?" |
-| `score_eb1a_criteria_scorecard` | Informational Kazarian Step 1 and Step 2 criteria scorecard rubric | "Score an EB-1A profile across judging, scholarly articles, and original contributions." |
-| `match_research_grants` | Matches researchers and deep-tech founders to 32 verified 2027 non-dilutive R&D grants, GPU/HPC compute credits, patent fast-tracks, and wet-lab incubators | "Find 2027 non-dilutive grants and GPU compute credits for a US biotech researcher." |
+| `get_uscis_field_benchmark` | A field's h-index figures at three levels of output, beside what the USCIS Policy Manual says about citations | "What do researchers in Biomedical Engineering reach for h-index, and what does USCIS say about it for an EB-1A?" |
+| `get_uscis_rfe_rebuttal_guide` | The USCIS Policy Manual's sentences on citations, papers, judging, letters or a request for evidence, quoted word for word with their chapter | "Quote what the USCIS Policy Manual says about judging the work of others for an EB-1A." |
+| `get_specialty_visa_benchmarks` | h-index figures and national wages (Bureau of Labor Statistics, May 2025) for ten occupations | "What does the top tenth of AI researchers earn in the US, and what h-index do they reach?" |
+| `match_research_grants` | Programmes that give researchers and companies free GPU and supercomputer time, and the official pages where grants are announced (no amounts or deadlines for grants) | "Where can a US graduate student apply for free GPU time, and what do they send in?" |
 
 ### Frontier Breakthrough Index
 | Tool | What it does | Try asking |
@@ -47,7 +47,7 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 
 Every tool is read-only (`readOnlyHint: true`). Every answer includes links to its corresponding page on frontierresearch.co and primary DOIs where available.
 
-**Not legal advice:** all visa, USCIS, and citation benchmark outputs are general informational estimates based on public bibliographic and government data (OpenAlex, ORCID, Semantic Scholar, BLS OEWS, and published USCIS Policy Manual text), not legal advice and not a substitute for a licensed immigration attorney.
+**Not legal advice.** Figures and quotations for petitions come from public sources (OpenAlex, the Bureau of Labor Statistics, the USCIS Policy Manual). For advice on a petition, ask a licensed immigration attorney.
 
 ## Connect It
 
@@ -75,7 +75,7 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 
 ## Data and Limits
 
-- Figures come from OpenAlex (CC0), ORCID, Crossref, Semantic Scholar, Europe PMC, OpenCitations, and BLS OEWS May 2024. FWCI compares a paper's citations with papers of the same field, year, and document type (1.0 is the world average).
+- Figures come from OpenAlex (CC0), ORCID, Crossref, Semantic Scholar, Europe PMC, OpenCitations, and BLS OEWS May 2025. FWCI compares a paper's citations with papers of the same field, year, and document type (1.0 is the world average).
 - Live paper, researcher, and independent-citation checks (`check_paper`, `check_researcher`, `check_independent_citations`) are rate-limited per connection because each reads OpenAlex live.
 - The server stores no prompts or personal query history: [privacy policy](https://frontierresearch.co/legal/privacy).
 
