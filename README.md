@@ -1,10 +1,11 @@
-# Frontier MCP Server (v1.16.0, 19 Read-Only Tools)
+# Frontier MCP Server (v1.17.0, 19 Read-Only Tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
 Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
 1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`) and **scientific/medical expert-witness verification** (`vet_expert_witness`: FRCP 26 10-year publications, own-record retractions, subfield percentiles, USPTO patent citations, and two-researcher co-author overlap for Daubert / Rule 702 and patent litigation).
+- `vet_investigator_kol`: Audits a scientific founder, PI, KOL, or SAB candidate for biotech/deep-tech VC diligence or pharma Medical Affairs (5-year velocity, career works, first/last/corresponding author leadership share, own-record retractions, subfield percentiles, external USPTO patent citations, ORCID peer reviews, and optional co-author overlap). Live web hub: https://frontierresearch.co/diligence
 2. **What the USCIS Policy Manual says about citations, word for word** (EB-1A, EB-1B, EB-2 NIW, O-1A and requests for evidence), beside h-index figures by field from OpenAlex and national wages from the Bureau of Labor Statistics. USCIS sets no citation count, h-index or percentile, so no tool here scores a petition.
 3. **What fourteen other countries ask of a researcher's papers** (UAE, Australia, UK, Japan, Taiwan, Singapore, Hong Kong, France, Saudi Arabia, Bahrain, South Korea, Austria, Slovenia, Panama), quoted from their official pages.
 4. **What learned societies ask of someone who nominates a colleague for Fellow** (IEEE, AGU, AAAS, the American Physical Society, and sixteen others in short), quoted from their own pages, with the deadline, and a draft of the nomination form from the colleague's papers.
@@ -14,7 +15,7 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.16.0`)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.17.0`)
 - **Open benchmark dataset (CC BY 4.0):** [frontierresearch.co/data](https://frontierresearch.co/data#uscis-benchmarks-dataset)
 
 ## All 19 Read-Only Tools
