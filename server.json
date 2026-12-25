@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
-  "title": "Frontier: research impact & USCIS citation benchmarks",
-  "description": "Independent citation, h-index & FWCI checks for EB-1A/O-1A/NIW evidence; scored research papers.",
-  "version": "1.9.0",
+  "title": "Frontier: research impact and citation checks",
+  "description": "Independent citation, h-index, FWCI, and expert-witness (Daubert/Rule 702) verification checks; USCIS and Fellow nomination rules.",
+  "version": "1.16.0",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
