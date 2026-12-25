@@ -1,10 +1,10 @@
-# Frontier MCP Server (v1.15.0, 18 Read-Only Tools)
+# Frontier MCP Server (v1.16.0, 19 Read-Only Tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
 Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
-1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`).
+1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`) and **scientific/medical expert-witness verification** (`vet_expert_witness`: FRCP 26 10-year publications, own-record retractions, subfield percentiles, USPTO patent citations, and two-researcher co-author overlap for Daubert / Rule 702 and patent litigation).
 2. **What the USCIS Policy Manual says about citations, word for word** (EB-1A, EB-1B, EB-2 NIW, O-1A and requests for evidence), beside h-index figures by field from OpenAlex and national wages from the Bureau of Labor Statistics. USCIS sets no citation count, h-index or percentile, so no tool here scores a petition.
 3. **What fourteen other countries ask of a researcher's papers** (UAE, Australia, UK, Japan, Taiwan, Singapore, Hong Kong, France, Saudi Arabia, Bahrain, South Korea, Austria, Slovenia, Panama), quoted from their official pages.
 4. **What learned societies ask of someone who nominates a colleague for Fellow** (IEEE, AGU, AAAS, the American Physical Society, and sixteen others in short), quoted from their own pages, with the deadline, and a draft of the nomination form from the colleague's papers.
@@ -14,16 +14,17 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.15.0`)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.16.0`)
 - **Open benchmark dataset (CC BY 4.0):** [frontierresearch.co/data](https://frontierresearch.co/data#uscis-benchmarks-dataset)
 
-## All 18 Read-Only Tools
+## All 19 Read-Only Tools
 
 ### Citation Impact & Independent Citations
 | Tool | What it does | Try asking |
 |------|--------------|------------|
 | `check_paper` | Any paper's citations, field-weighted citation impact (FWCI), citation percentile, and retraction or correction status | "What is the FWCI of 10.1038/s41586-026-11174-3, and has it been retracted?" |
 | `check_researcher` | A researcher's whole publication record by ORCID iD or OpenAlex author id: papers, citations, h-index, mean FWCI, top-10% papers | "What is the h-index and mean FWCI for ORCID 0000-0001-9161-999X?" |
+| `vet_expert_witness` | Audits an expert witness's 10-year publications (FRCP 26), own-record retractions, subfield percentiles, USPTO patent citations, ORCID peer reviews, and optional co-author overlap with a second researcher. | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness for a Daubert review and check co-author overlap with Drew Weissman." |
 | `check_independent_citations` | Sorts every citing paper into self-citations, past co-author citations, and independent citations (with countries, institutions, journals, citing quotes, and filing-date cutoff) plus verified ORCID peer-review activity with OpenAlex journal selectivity (`/check/peer-reviews`) | "Separate independent citations and verify ORCID peer reviews for ORCID 0000-0001-9161-999X." |
 | `check_citation_percentile` | Where an h-index stands among researchers of the same subfield with about as many papers | "Where does an h-index of 18 with 25 papers stand in Artificial Intelligence?" |
 | `check_references` | Takes a reference list and says which works cannot be found in any index, which are cited with a wrong author, year, journal or DOI, and which were retracted | "Check this reference list before I submit." |
