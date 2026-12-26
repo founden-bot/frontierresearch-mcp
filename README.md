@@ -100,3 +100,12 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 ## About
 
 Frontier is operated by O-mega Enterprise, Inc. Questions: hello@frontierresearch.co. This repository documents the hosted server; the live server runs at [frontierresearch.co/api/mcp](https://frontierresearch.co/api/mcp).
+
+
+## Companion Daily-Workflow Researcher Tools (Free, Open Source)
+
+- **Zotero plugin (`v1.1.0`):** [FWCI for Zotero](https://github.com/founden-bot/zotero-fwci) ([install page](https://frontierresearch.co/tools/zotero-fwci)) adds sortable FWCI, citation percentile, independent citations, retraction warnings, and direct grant/EB-1A dossier links inside Zotero 9-11.
+- **Browser add-on & userscript (`v1.3.0`):** [FWCI for Google Scholar, PubMed, arXiv, bioRxiv & medRxiv](https://github.com/founden-bot/pubmed-fwci) ([install page](https://frontierresearch.co/tools/fwci-google-scholar)).
+- **Overleaf & LaTeX (`v1.1.0`):** [cvcitations](https://github.com/founden-bot/cvcitations) (`\cvgrantline{}`, `\cvcitations{}`, `\cvhindex{}`) with one-click Overleaf NIH/NSF/ERC grant biosketch starter.
+- **Agent skills (`v1.6.0`):** [citation-skills](https://github.com/founden-bot/citation-skills) (`npx skills add founden-bot/citation-skills`, 7 skills including `grant-readiness`).
+- **Verified Dossiers & Annual Lab Plans:** Single verified PDF/Word/CSV dossiers at [frontierresearch.co/grant-impact](https://frontierresearch.co/grant-impact) ($49 once), multi-dossier packs at [/packs](https://frontierresearch.co/packs) ($299-$1,499), and Lab/Practice annual plans at [/subscriptions](https://frontierresearch.co/subscriptions) ($590-$1,190/yr).
