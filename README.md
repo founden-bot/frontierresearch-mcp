@@ -82,6 +82,22 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 
 **ChatGPT:** Frontier is live in the ChatGPT plugin directory (v1.1.0), or connect directly via Settings -> Apps -> Developer mode using `https://frontierresearch.co/api/mcp`.
 
+
+**Gemini CLI & A2A discovery:**
+
+```bash
+gemini mcp add --transport http frontier https://frontierresearch.co/api/mcp
+# A2A Agent Card: https://frontierresearch.co/.well-known/agent.json
+```
+
+**Zero-dependency Node / npx CLI & open HTTP API (no key, CC BY 4.0):**
+
+```bash
+npx github:founden-bot/frontierresearch-mcp percentile "Molecular Biology" 10 14
+npx github:founden-bot/frontierresearch-mcp orcid 0000-0001-9161-999X
+curl "https://frontierresearch.co/api/percentile?field=Artificial+Intelligence&stage=10&h=14&format=md"
+```
+
 ## Data and Limits
 
 - Figures come from OpenAlex (CC0), ORCID, Crossref, Semantic Scholar, Europe PMC, OpenCitations, and BLS OEWS May 2025. FWCI compares a paper's citations with papers of the same field, year, and document type (1.0 is the world average).
@@ -95,7 +111,7 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 - [The h-index and citations of new IEEE Fellows](https://frontierresearch.co/fellow-nomination/ieee/citations) and [of new APS Fellows](https://frontierresearch.co/fellow-nomination/aps/citations)
 - [h-index Percentiles by Field and Career Stage (249 subfields, CC BY 4.0 CSV, JSON & Python lookup)](https://github.com/founden-bot/h-index-percentiles) | Archival DOI: [10.5281/zenodo.25645435](https://doi.org/10.5281/zenodo.25645435) | Web table: [frontierresearch.co/citation-percentiles-2027](https://frontierresearch.co/citation-percentiles-2027?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles)
 - [Sample Citation Dossier (Grants, Tenure & EB-1A/NIW/O-1A, no sign-up)](https://frontierresearch.co/eb1a-niw-citations/sample?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles)
-- [Multi-Dossier Credit Packs (5 / 15 / 50) & Yearly Lab / Immigration-Practice Plans (-,190/yr)](https://frontierresearch.co/subscriptions?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles) ([credit packs](https://frontierresearch.co/packs?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles))
+- [Multi-Dossier Credit Packs (5 / 15 / 50) & Yearly Lab / Immigration-Practice Plans ($590-$1,190/yr)](https://frontierresearch.co/subscriptions?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles) ([credit packs](https://frontierresearch.co/packs?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles))
 
 ## About
 
