@@ -1,4 +1,4 @@
-# Frontier MCP Server (v1.17.0, 19 Read-Only Tools)
+# Frontier MCP Server (v1.19.0, 22 read-only tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
@@ -15,10 +15,10 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.17.0`)
-- **Open benchmark dataset (CC BY 4.0):** [frontierresearch.co/data](https://frontierresearch.co/data#uscis-benchmarks-dataset)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.19.0`)
+- **Open dataset (CC BY 4.0):** h-index percentiles by field and career stage, 249 subfields, with 95% intervals: [10.5281/zenodo.25645435](https://doi.org/10.5281/zenodo.25645435)
 
-## All 19 Read-Only Tools
+## All 22 tools
 
 ### Citation Impact & Independent Citations
 | Tool | What it does | Try asking |
@@ -26,8 +26,11 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 | `check_paper` | Any paper's citations, field-weighted citation impact (FWCI), citation percentile, and retraction or correction status | "What is the FWCI of 10.1038/s41586-026-11174-3, and has it been retracted?" |
 | `check_researcher` | A researcher's whole publication record by ORCID iD or OpenAlex author id: papers, citations, h-index, mean FWCI, top-10% papers | "What is the h-index and mean FWCI for ORCID 0000-0001-9161-999X?" |
 | `vet_expert_witness` | Audits an expert witness's 10-year publications (FRCP 26), own-record retractions, subfield percentiles, USPTO patent citations, ORCID peer reviews, and optional co-author overlap with a second researcher. | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness for a Daubert review and check co-author overlap with Drew Weissman." |
+| `vet_investigator_kol` | A scientific founder's or investigator's record for a company or an investor: papers of the last five years, senior authorship, retractions, standing in the subfield, US patents that cite the work, co-author overlap | "What does the record of ORCID 0000-0002-1864-3851 show, and has any paper been retracted?" |
 | `check_independent_citations` | Sorts every citing paper into self-citations, past co-author citations, and independent citations (with countries, institutions, journals, citing quotes, and filing-date cutoff) plus verified ORCID peer-review activity with OpenAlex journal selectivity (`/check/peer-reviews`) | "Separate independent citations and verify ORCID peer reviews for ORCID 0000-0001-9161-999X." |
 | `check_citation_percentile` | Where an h-index stands among researchers of the same subfield with about as many papers | "Where does an h-index of 18 with 25 papers stand in Artificial Intelligence?" |
+| `grant_visa_percentile_lookup` | What h-index is typical, top 25%, top 10% and top 5% in 249 subfields, 5, 10, 15, 20 or 30 years after a first paper, with the 95% interval, and where one h-index stands | "Is an h-index of 14 good in molecular biology ten years after a first paper?" |
+| `paper_citation_benchmark` | How many citations put a paper in the top 1%, 5%, 10%, 25% or 50% of its field and year, 2016 to 2025 | "Is 50 citations good for a 2022 paper in medicine?" |
 | `check_references` | Takes a reference list and says which works cannot be found in any index, which are cited with a wrong author, year, journal or DOI, and which were retracted | "Check this reference list before I submit." |
 | `check_retraction` | Whether one paper was retracted, reinstated, corrected or put under an expression of concern, with the date and the notice | "Has 10.1111/j.1751-7176.2008.07572.x been retracted, and when?" |
 | `suggest_reviewers` | People who could peer-review a manuscript, with its authors' co-authors and colleagues left out | "Suggest reviewers for my manuscript: here are its title, abstract and the authors' ORCID iDs." |

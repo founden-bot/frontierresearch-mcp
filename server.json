@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
   "title": "Frontier: research impact and citation checks",
-  "description": "Independent citations, FWCI, VC/KOL diligence, Daubert expert vetting, USCIS & Fellow checks.",
-  "version": "1.17.0",
+  "description": "Who cites a researcher, FWCI, h-index percentiles by field and career stage, retraction checks.",
+  "version": "1.19.0",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
