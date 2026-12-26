@@ -1,0 +1,28 @@
+{
+  "name": "frontier-citations",
+  "version": "1.20.0",
+  "description": "Zero-dependency CLI & remote MCP server reference for live OpenAlex citation percentiles, ORCID impact checks, and CC BY 4.0 field benchmarks (frontierresearch.co).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://frontierresearch.co/assistants",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/frontierresearch-mcp.git"
+  },
+  "bin": {
+    "frontier-citations": "./bin/frontier-citations.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "openalex",
+    "orcid",
+    "citations",
+    "h-index",
+    "fwci",
+    "bibliometrics",
+    "mcp",
+    "scientometrics"
+  ]
+}
