@@ -93,7 +93,9 @@ npx -y mcp-remote https://frontierresearch.co/api/mcp
 - [OpenAlex FWCI & h-Index Peer Benchmarks for 2027 Faculty Reviews (SciVal/InCites Alternative)](https://frontierresearch.co/blog/free-scival-incites-alternative-fwci-2027-faculty-reviews)
 - [2027 EB-1A, O-1A & NIW Independent Citation Workflow & USCIS FOIA Guide](https://frontierresearch.co/blog/law-firm-eb1a-niw-independent-citation-workflow-2027)
 - [The h-index and citations of new IEEE Fellows](https://frontierresearch.co/fellow-nomination/ieee/citations) and [of new APS Fellows](https://frontierresearch.co/fellow-nomination/aps/citations)
-- [2027 28-Subfield USCIS Citation Percentile Dataset (CC BY 4.0 CSV & JSON)](./datasets/uscis-citation-benchmarks-2027.csv)
+- [h-index Percentiles by Field and Career Stage (249 subfields, CC BY 4.0 CSV, JSON & Python lookup)](https://github.com/founden-bot/h-index-percentiles) | Archival DOI: [10.5281/zenodo.25645435](https://doi.org/10.5281/zenodo.25645435) | Web table: [frontierresearch.co/citation-percentiles-2027](https://frontierresearch.co/citation-percentiles-2027?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles)
+- [Sample Citation Dossier (Grants, Tenure & EB-1A/NIW/O-1A, no sign-up)](https://frontierresearch.co/eb1a-niw-citations/sample?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles)
+- [Multi-Dossier Credit Packs (5 / 15 / 50) & Yearly Lab / Immigration-Practice Plans (-,190/yr)](https://frontierresearch.co/subscriptions?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles) ([credit packs](https://frontierresearch.co/packs?utm_source=github&utm_medium=mcp-readme&utm_campaign=h-index-percentiles))
 
 ## About
 
