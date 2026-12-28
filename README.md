@@ -1,8 +1,8 @@
-# Frontier MCP Server (v1.19.0, 22 read-only tools)
+# Frontier MCP Server (v1.22.0, 25 read-only tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
-Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
+Frontier gives AI assistants (Claude, Gemini CLI, Perplexity, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
 1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`) and **scientific/medical expert-witness verification** (`vet_expert_witness`: FRCP 26 10-year publications, own-record retractions, subfield percentiles, USPTO patent citations, and two-researcher co-author overlap for Daubert / Rule 702 and patent litigation).
 - `vet_investigator_kol`: Audits a scientific founder, PI, KOL, or SAB candidate for biotech/deep-tech VC diligence or pharma Medical Affairs (5-year velocity, career works, first/last/corresponding author leadership share, own-record retractions, subfield percentiles, external USPTO patent citations, ORCID peer reviews, and optional co-author overlap). Live web hub: https://frontierresearch.co/diligence
@@ -15,19 +15,21 @@ Frontier gives AI assistants (Claude, ChatGPT, Claude Code, Cursor, Windsurf, Cl
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.19.0`)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.22.0`)
+- **No ORCID iD required:** `check_independent_citations`, `check_researcher`, and `GET https://frontierresearch.co/api/percentile?q=<name_or_paper_doi>&format=md` all accept a researcher's name, one of their paper DOIs/URLs/titles, or an ORCID iD.
+- **Claude Code / Gemini CLI quick connect:** `claude mcp add --transport http frontier https://frontierresearch.co/api/mcp` | `gemini mcp add --transport http frontier https://frontierresearch.co/api/mcp`
 - **Open dataset (CC BY 4.0):** h-index percentiles by field and career stage, 249 subfields, with 95% intervals: [10.5281/zenodo.25645435](https://doi.org/10.5281/zenodo.25645435)
 
-## All 22 tools
+## All 25 tools
 
 ### Citation Impact & Independent Citations
 | Tool | What it does | Try asking |
 |------|--------------|------------|
 | `check_paper` | Any paper's citations, field-weighted citation impact (FWCI), citation percentile, and retraction or correction status | "What is the FWCI of 10.1038/s41586-026-11174-3, and has it been retracted?" |
-| `check_researcher` | A researcher's whole publication record by ORCID iD or OpenAlex author id: papers, citations, h-index, mean FWCI, top-10% papers | "What is the h-index and mean FWCI for ORCID 0000-0001-9161-999X?" |
+| `check_researcher` | A researcher's whole publication record by name, paper DOI/title, ORCID iD, or OpenAlex author id (no ORCID iD required): papers, citations, h-index, mean FWCI, top-10% papers | "What is Jennifer Doudna's h-index and mean FWCI?" |
 | `vet_expert_witness` | Audits an expert witness's 10-year publications (FRCP 26), own-record retractions, subfield percentiles, USPTO patent citations, ORCID peer reviews, and optional co-author overlap with a second researcher. | "Vet ORCID 0000-0002-1864-3851 as a scientific expert witness for a Daubert review and check co-author overlap with Drew Weissman." |
 | `vet_investigator_kol` | A scientific founder's or investigator's record for a company or an investor: papers of the last five years, senior authorship, retractions, standing in the subfield, US patents that cite the work, co-author overlap | "What does the record of ORCID 0000-0002-1864-3851 show, and has any paper been retracted?" |
-| `check_independent_citations` | Sorts every citing paper into self-citations, past co-author citations, and independent citations (with countries, institutions, journals, citing quotes, and filing-date cutoff) plus verified ORCID peer-review activity with OpenAlex journal selectivity (`/check/peer-reviews`) | "Separate independent citations and verify ORCID peer reviews for ORCID 0000-0001-9161-999X." |
+| `check_independent_citations` | Sorts every citing paper into self-citations, past co-author citations, and independent citations from a researcher name, paper DOI/title, or ORCID iD (no ORCID iD required), returning countries, institutions, journals, citing quotes, filing-date cutoffs, ORCID peer reviews, and direct exhibit-ready preview links (`/check/citations/preview`) | "Check independent citations for Jennifer Doudna (or the first author of 10.1126/science.1225829) for an EB-1A petition." |
 | `check_citation_percentile` | Where an h-index stands among researchers of the same subfield with about as many papers | "Where does an h-index of 18 with 25 papers stand in Artificial Intelligence?" |
 | `grant_visa_percentile_lookup` | What h-index is typical, top 25%, top 10% and top 5% in 249 subfields, 5, 10, 15, 20 or 30 years after a first paper, with the 95% interval, and where one h-index stands | "Is an h-index of 14 good in molecular biology ten years after a first paper?" |
 | `paper_citation_benchmark` | How many citations put a paper in the top 1%, 5%, 10%, 25% or 50% of its field and year, 2016 to 2025 | "Is 50 citations good for a 2022 paper in medicine?" |
