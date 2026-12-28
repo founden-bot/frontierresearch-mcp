@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
   "title": "Frontier: research impact and citation checks",
-  "description": "Who cites a researcher, FWCI, h-index percentiles by field and career stage, retraction checks.",
-  "version": "1.19.0",
+  "description": "Independent citations, FWCI, h-index percentiles, and EB-1A/O-1A/NIW exhibit previews by name, paper DOI/title, or ORCID iD (no ORCID required).",
+  "version": "1.22.0",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
