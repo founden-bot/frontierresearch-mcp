@@ -48,6 +48,9 @@ Frontier gives AI assistants (Claude, Gemini CLI, Perplexity, ChatGPT, Claude Co
 | `match_research_grants` | Programmes that give researchers and companies free GPU and supercomputer time, and the official pages where grants are announced (no amounts or deadlines for grants) | "Where can a US graduate student apply for free GPU time, and what do they send in?" |
 
 ### Frontier Breakthrough Index
+
+[Which quantum papers would you read before funding a prototype?](examples/technology-scouting) Compare two experiments, inspect their sources with `get_breakthrough`, or run the Python screen on a different field. [View the Quantum brief](https://frontierresearch.co/teams/briefing/quantum?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting).
+
 | Tool | What it does | Try asking |
 |------|--------------|------------|
 | `latest_breakthroughs` | Newly scored papers added to the Frontier Index, optionally filtered by field | "What's new in neuroscience research this week?" |
