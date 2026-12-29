@@ -49,7 +49,7 @@ Frontier gives AI assistants (Claude, Gemini CLI, Perplexity, ChatGPT, Claude Co
 
 ### Frontier Breakthrough Index
 
-[Which quantum papers would you read before funding a prototype?](examples/technology-scouting) Compare two experiments, inspect their sources with `get_breakthrough`, or run the Python screen on a different field. [View the Quantum brief](https://frontierresearch.co/teams/briefing/quantum?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting).
+[Which papers would you read before funding a prototype?](examples/technology-scouting) Screen 414 papers by field, compare two quantum experiments and inspect their sources with `get_breakthrough`. [View the Quantum brief](https://frontierresearch.co/teams/briefing/quantum?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting).
 
 | Tool | What it does | Try asking |
 |------|--------------|------------|
