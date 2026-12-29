@@ -1,4 +1,25 @@
-# Which quantum papers would you read before funding a prototype?
+# Which papers would you read before funding a prototype?
+
+## Pick a field for your Q1 review
+
+[View the CSV of all 76 shortlisted papers](shortlists-2026-12-28.csv) or choose a field below for a free weekly sample and Team monitoring options. We screened 414 papers published from October 1 through December 28, 2026. A paper stayed unless another in the same field matched or beat it on all three scores and beat it on at least one. Small fields can keep every paper.
+
+| Weekly briefing | Papers screened | Kept |
+| --- | ---: | ---: |
+| [AI & Computing](https://frontierresearch.co/teams/briefing/ai?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=ai) | 32 | 10 |
+| [Biomedicine & Health](https://frontierresearch.co/teams/briefing/bio?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=bio) | 142 | 7 |
+| [Climate & Environment](https://frontierresearch.co/teams/briefing/climate?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=climate) | 26 | 5 |
+| [Materials & Energy](https://frontierresearch.co/teams/briefing/materials?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=materials) | 25 | 9 |
+| [Mathematics](https://frontierresearch.co/teams/briefing/math?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=math) | 1 | 1 |
+| [Neuroscience](https://frontierresearch.co/teams/briefing/neuro?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=neuro) | 47 | 12 |
+| [Physics](https://frontierresearch.co/teams/briefing/physics?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=physics) | 70 | 13 |
+| [Quantum](https://frontierresearch.co/teams/briefing/quantum?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=quantum) | 42 | 8 |
+| [Space & Astronomy](https://frontierresearch.co/teams/briefing/space?via=scout-github&utm_source=github&utm_medium=referral&utm_campaign=q1_2027_scouting&utm_content=space) | 26 | 10 |
+| Other frontiers | 3 | 1 |
+
+The last row groups papers outside the nine weekly briefings. The [December 28 archive](https://zenodo.org/records/25733775) contains the source data for all ten rows. Run the script below once per field with that snapshot to repeat the screen.
+
+## An example from electron microscopy
 
 Two teams reported entanglement between free electrons and photons on December 9, 2026. A team designing an imaging experiment and a team building an optical interface might pick different papers first. A single overall score hides that choice.
 
