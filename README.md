@@ -1,8 +1,12 @@
-# Frontier MCP Server (v1.28.0, 30 read-only tools)
+# Frontier MCP Server & Cursor / Grok / Claude Plugin (v1.28.1, 33 tools)
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
-Frontier gives AI assistants (Claude, Gemini CLI, Perplexity, ChatGPT, Claude Code, Cursor, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
+**Remote Streamable HTTP MCP endpoints:**
+- **One-click OAuth 2.1 connect (Cursor, Grok Bot, Claude, Codex):** `https://frontierresearch.co/api/mcp/connect` (RFC 9728 / RFC 8414 / RFC 7591 Dynamic Client Registration + PKCE S256)
+- **Public + Hybrid OAuth 2.1 endpoint:** `https://frontierresearch.co/api/mcp` (31 read-only research, prior-art, patent, and citation verification tools open without auth + 2 OAuth-protected dossier tools: `get_my_dossiers` and `unlock_verified_dossier`)
+
+Frontier gives AI assistants (Cursor, Grok Bot, Claude, Gemini CLI, Perplexity, ChatGPT, Claude Code, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
 1. **Independent citation & researcher impact checks** from [OpenAlex](https://openalex.org), ORCID, Crossref, Semantic Scholar, and Europe PMC: paper FWCI and retractions, whole-record researcher h-index and top-10% papers, and **self-citation / past-co-author citation separation** (`check_independent_citations`) and **scientific/medical expert-witness verification** (`vet_expert_witness`: FRCP 26 10-year publications, own-record retractions, subfield percentiles, USPTO patent citations, and two-researcher co-author overlap for Daubert / Rule 702 and patent litigation).
 - `audit_scientific_claim`: Verifies for biotech BD, deep-tech VC, IP/patent researchers, and R&D leads whether a cited breakthrough paper (and optional pitch or vendor claim) holds up against independent lab replication (excluding originating authors and institutions), newer contradicting studies, failed replications, PubMed CommentIn formal commentaries, publisher notices, preprint status, and external USPTO patent citations. Live web audit & shareable $49 dossier: https://frontierresearch.co/diligence/claim-check
