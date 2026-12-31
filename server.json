@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
-  "title": "Frontier: scientific claim diligence, breakthrough index & citation checks",
-  "description": "Verify scientific claims, independent replication, grant prior work, FWCI, and h-index percentiles.",
-  "version": "1.27.0",
+  "title": "Frontier: scientific claim diligence, prior-art audits & citation verification",
+  "description": "Verify scientific claims, BibTeX/RIS prior-art files, independent replication, patent citations, FWCI, and researcher citation impact via OAuth 2.1 MCP.",
+  "version": "1.28.1",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
@@ -22,6 +22,10 @@
     }
   ],
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://frontierresearch.co/api/mcp/connect"
+    },
     {
       "type": "streamable-http",
       "url": "https://frontierresearch.co/api/mcp"
