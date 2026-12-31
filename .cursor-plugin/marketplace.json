@@ -1,0 +1,17 @@
+{
+  "name": "frontier",
+  "owner": {
+    "name": "Frontier",
+    "email": "hello@frontierresearch.co"
+  },
+  "metadata": {
+    "description": "Frontier: scientific claim diligence, BibTeX prior-art audits, patent citations, and independent citation verification for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "frontier",
+      "source": "./",
+      "description": "Verify scientific papers, BibTeX/RIS prior-art reference files, independent lab replications, retractions, external USPTO patent citations, and researcher citation impact via Frontier's OAuth 2.1 remote MCP server (33 tools)."
+    }
+  ]
+}
