@@ -1,0 +1,29 @@
+{
+  "name": "frontier",
+  "displayName": "Frontier",
+  "version": "1.28.1",
+  "description": "Verify scientific papers, BibTeX/RIS prior-art reference files, independent lab replications, retractions, external USPTO patent citations, and researcher citation impact via Frontier's OAuth 2.1 remote MCP server (33 tools).",
+  "author": {
+    "name": "Frontier",
+    "email": "hello@frontierresearch.co",
+    "url": "https://frontierresearch.co"
+  },
+  "homepage": "https://frontierresearch.co/assistants",
+  "repository": "https://github.com/founden-bot/frontierresearch-mcp",
+  "license": "MIT",
+  "keywords": [
+    "scientific research",
+    "citations",
+    "bibtex",
+    "prior art",
+    "patents",
+    "openalex",
+    "orcid",
+    "retractions",
+    "mcp"
+  ],
+  "documentationUrl": "https://frontierresearch.co/assistants",
+  "supportUrl": "https://frontierresearch.co/assistants",
+  "privacyPolicyUrl": "https://frontierresearch.co/privacy",
+  "termsOfServiceUrl": "https://frontierresearch.co/terms"
+}
