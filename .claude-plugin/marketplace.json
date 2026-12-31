@@ -1,0 +1,14 @@
+{
+  "name": "frontier-research",
+  "description": "Frontier: scientific claim diligence, BibTeX prior-art audits, patent citations, and independent citation verification for AI agents.",
+  "owner": {
+    "name": "Frontier",
+    "email": "hello@frontierresearch.co"
+  },
+  "plugins": [
+    {
+      "name": "frontier",
+      "source": "./"
+    }
+  ]
+}
