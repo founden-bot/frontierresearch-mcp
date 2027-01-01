@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
-  "title": "Frontier: scientific claim diligence, prior-art audits & citation verification",
-  "description": "Verify scientific claims, BibTeX/RIS prior-art files, independent replication, patent citations, FWCI, and researcher citation impact via OAuth 2.1 MCP.",
-  "version": "1.28.1",
+  "title": "Frontier: grant literature synthesis, claim diligence & citation verification",
+  "description": "Verify grant-deadline literature & NIH PMCIDs, .bib/.ris prior-art files, scientific claims, FWCI & h-index percentiles via OAuth 2.1 MCP.",
+  "version": "1.29.0",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
