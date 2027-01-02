@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * frontier-citations v1.32.0
+ * frontier-citations v1.32.1
  * Zero-dependency CLI and stdio MCP bridge for Frontier's live OpenAlex + ORCID
  * independent-citation, biotech claim-diligence, h-index percentile, and expert-witness APIs.
  *
@@ -12,7 +12,7 @@ import { readFileSync, realpathSync } from "node:fs";
 import { createInterface } from "node:readline";
 import { pathToFileURL } from "node:url";
 
-const VERSION = "1.32.0";
+const VERSION = "1.32.1";
 const USER_AGENT = `frontier-citations-cli/${VERSION}`;
 const PERCENTILE_API = "https://frontierresearch.co/api/percentile";
 const MCP_URL = "https://frontierresearch.co/api/mcp";
