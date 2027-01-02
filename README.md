@@ -5,6 +5,9 @@
 **Remote Streamable HTTP MCP endpoints:**
 - **One-click OAuth 2.1 connect (Cursor, Grok Bot, Claude, Codex):** `https://frontierresearch.co/api/mcp/connect` (RFC 9728 / RFC 8414 / RFC 7591 Dynamic Client Registration + PKCE S256)
 - **Public + Hybrid OAuth 2.1 endpoint:** `https://frontierresearch.co/api/mcp` (32 read-only research, prior-art, patent, and citation verification tools open without auth + 2 OAuth-protected dossier tools: `get_my_dossiers` and `unlock_verified_dossier`)
+- **Agent discovery & instant self-serve dossiers (Claude, Gemini, Perplexity, A2A v0.3):**
+  - A2A v0.3 Agent Card: `https://frontierresearch.co/.well-known/agent-card.json` (alias `/.well-known/agent.json`) | MCP Server Card: `https://frontierresearch.co/.well-known/mcp.json` | LLM Index: `https://frontierresearch.co/llms.txt`
+  - Self-serve verified reports (instant email link, PDF/CSV/QR, 14-day refund): Single Verified Citation or Claim Diligence Report ($49: https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p) | Complete USCIS Evidence Bundle ($149: https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q) | Firm / Lab 5-Report Pack ($499: https://buy.stripe.com/00w9AUci1ftjdZH5WK67S0r) | Live Claim Audit: `https://frontierresearch.co/diligence/claim-check`
 
 Frontier gives AI assistants (Cursor, Grok Bot, Claude, Gemini CLI, Perplexity, ChatGPT, Claude Code, Windsurf, Cline, and any Streamable HTTP MCP client) live access to:
 
