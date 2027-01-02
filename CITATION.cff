@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Frontier Research Intelligence & Scientific Claim Diligence MCP"
+message: "If you use Frontier's breakthrough evidence index, 249-subfield h-index benchmarks, or scientific claim-independence audit tools, please cite this software and dataset."
+type: software
+authors:
+  - name: "Frontier (O-mega Enterprise, Inc.)"
+    website: "https://frontierresearch.co"
+    country: US
+repository-code: "https://github.com/founden-bot/frontierresearch-mcp"
+url: "https://frontierresearch.co"
+abstract: "34-tool Streamable HTTP MCP server, A2A v0.3 Agent Card, and CC BY 4.0 open scientific benchmark datasets built on OpenAlex (CC0), Crossref/Retraction Watch, PubMed/Europe PMC, ORCID, Semantic Scholar, and USPTO PatentsView. Separates independent lab replications from co-author citations, flags publisher notices and retractions, audits BibTeX/RIS non-patent literature (NPL), and computes career-stage subfield h-index percentiles."
+keywords:
+  - bibliometrics
+  - scientific-integrity
+  - biotech-due-diligence
+  - citation-analysis
+  - openalex
+  - retraction-watch
+  - mcp-server
+  - a2a-agent
+  - uspto-patents
+license: CC-BY-4.0
+version: "1.31.0"
+date-released: "2027-01-02"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25890026"
+    description: "Zenodo Q1 2027 Biotech & Scientific Citation Independence Audit Archive"
+  - type: url
+    value: "https://frontierresearch.co/.well-known/agent-card.json"
+    description: "A2A Agent Card"
+  - type: url
+    value: "https://frontierresearch.co/api/mcp"
+    description: "Streamable HTTP MCP Endpoint"
