@@ -42,5 +42,6 @@
     "nih-grant",
     "expert-witness",
     "research-software"
-  ]
+  ],
+  "mcpName": "co.frontierresearch/frontier"
 }
