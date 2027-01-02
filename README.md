@@ -2,6 +2,10 @@
 
 [![Frontier MCP connector](https://glama.ai/mcp/connectors/co.frontierresearch/frontier/badges/score.svg)](https://glama.ai/mcp/connectors/co.frontierresearch/frontier)
 
+**Zero-install npm CLI & stdio MCP bridge (`frontier-citations@1.32.1`, MIT):**
+- npm package: `https://www.npmjs.com/package/frontier-citations` (`npx frontier-citations claim 10.1038/s41586-025-10014-0` | `npx frontier-citations researcher 0000-0001-9161-999X --purpose grant` | `npx -y frontier-citations mcp`)
+- 30% off first verified PDF/Word/CSV dossier or Pro yearly plan with code `MCP30` (credits valid 12 months): `https://frontierresearch.co/pro?promo=MCP30&item=report&via=mcp-readme&utm_source=npm-cli&utm_medium=partner&utm_campaign=jan2027-partner-unlock#plans`
+
 **Remote Streamable HTTP MCP endpoints:**
 - **One-click OAuth 2.1 connect (Cursor, Grok Bot, Claude, Codex):** `https://frontierresearch.co/api/mcp/connect` (RFC 9728 / RFC 8414 / RFC 7591 Dynamic Client Registration + PKCE S256)
 - **Public + Hybrid OAuth 2.1 endpoint:** `https://frontierresearch.co/api/mcp` (32 read-only research, prior-art, patent, and citation verification tools open without auth + 2 OAuth-protected dossier tools: `get_my_dossiers` and `unlock_verified_dossier`)
