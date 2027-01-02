@@ -1,0 +1,7 @@
+label,doi,openalex_id,journal,pub_date,fwci,total_citations,sampled_citers,independent_labs,independent_pct,self_coauthor,self_pct,same_institution,same_inst_pct,retracted_citers_in_sample,distinct_countries_in_sample,distinct_institutions_in_sample,frontier_claim_check_url
+"AlphaGenome",10.1038/s41586-025-10014-0,W7125967877,"Nature",2026-01-28,699.78,887,200,195,97.5,5,2.5,0,0.0,0,49,610,https://frontierresearch.co/diligence/claim-check?q=10.1038/s41586-025-10014-0
+"Evo 2",10.1038/s41586-026-10176-5,W7133517058,"Nature",2026-03-04,588.12,834,200,145,72.5,21,10.5,34,17.0,0,66,673,https://frontierresearch.co/diligence/claim-check?q=10.1038/s41586-026-10176-5
+"AI Co-Scientist",10.1038/s41586-026-10644-y,W4416043407,"Nature",2026-05-19,1462.05,1668,200,159,79.5,8,4.0,33,16.5,0,35,436,https://frontierresearch.co/diligence/claim-check?q=10.1038/s41586-026-10644-y
+"IQ-TREE 3",10.1093/molbev/msag117,W4409216400,"Molecular Biology and Evolution",2026-05-01,1425.13,1764,200,190,95.0,7,3.5,3,1.5,0,77,747,https://frontierresearch.co/diligence/claim-check?q=10.1093/molbev/msag117
+"Hallmarks of Cancer 2026",10.1016/j.cell.2025.12.049,W7126111491,"Cell",2026-01-29,281.03,510,200,199,99.5,1,0.5,0,0.0,0,46,528,https://frontierresearch.co/diligence/claim-check?q=10.1016/j.cell.2025.12.049
+"H. pylori BabA Antibodies",10.1126/scitranslmed.adx0302,W4378232622,"Science Translational Medicine",2026-12-23,53.59,27,27,26,96.3,1,3.7,0,0.0,0,5,9,https://frontierresearch.co/diligence/claim-check?q=10.1126/scitranslmed.adx0302
