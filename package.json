@@ -1,6 +1,6 @@
 {
   "name": "frontier-citations",
-  "version": "1.32.0",
+  "version": "1.32.1",
   "description": "Zero-dependency CLI and stdio MCP bridge for Frontier's live OpenAlex/ORCID independent citation audits, biotech claim diligence, h-index percentiles, and expert-witness vetting (frontierresearch.co).",
   "type": "module",
   "license": "MIT",
@@ -8,13 +8,13 @@
   "homepage": "https://frontierresearch.co/assistants",
   "repository": {
     "type": "git",
-    "url": "https://github.com/founden-bot/frontierresearch-mcp.git"
+    "url": "git+https://github.com/founden-bot/frontierresearch-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/founden-bot/frontierresearch-mcp/issues"
   },
   "bin": {
-    "frontier-citations": "./bin/frontier-citations.mjs"
+    "frontier-citations": "bin/frontier-citations.mjs"
   },
   "files": [
     "bin/frontier-citations.mjs",
