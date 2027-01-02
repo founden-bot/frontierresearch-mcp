@@ -53,4 +53,6 @@ Connect Frontier's remote MCP server (`https://frontierresearch.co/api/mcp`, 34 
 }
 ```
 
+Visual SVG chart & RPubs report: [https://rpubs.com/FrontierResearch/q1-2027-biotech-citation-independence-audit](https://rpubs.com/FrontierResearch/q1-2027-biotech-citation-independence-audit)
+
 Raw machine-readable dataset: [`q1-2027-biotech-citation-independence.csv`](./q1-2027-biotech-citation-independence.csv).
