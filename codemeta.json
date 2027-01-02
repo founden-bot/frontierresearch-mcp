@@ -1,0 +1,46 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "frontier-citations",
+  "version": "1.32.0",
+  "description": "Zero-dependency CLI and stdio MCP bridge for live OpenAlex and ORCID independent citation audits (excluding self-citations and co-authors), biotech scientific claim-replication diligence, 249-subfield career-stage h-index percentiles, expert-witness vetting, and research-software citation separation.",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/founden-bot/frontierresearch-mcp",
+  "url": "https://frontierresearch.co/assistants",
+  "issueTracker": "https://github.com/founden-bot/frontierresearch-mcp/issues",
+  "programmingLanguage": [
+    "JavaScript",
+    "Node.js"
+  ],
+  "runtimePlatform": "Node.js >= 18",
+  "applicationCategory": [
+    "Scientometrics",
+    "Bibliometrics",
+    "Scientific Due Diligence",
+    "Model Context Protocol"
+  ],
+  "keywords": [
+    "OpenAlex",
+    "ORCID",
+    "independent citations",
+    "h-index percentiles",
+    "FWCI",
+    "scientific claim diligence",
+    "biotech replication audit",
+    "expert witness vetting",
+    "EB-1A",
+    "NIW",
+    "NIH grant impact",
+    "MCP"
+  ],
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Frontier (O-mega Enterprise, Inc.)",
+      "url": "https://frontierresearch.co",
+      "email": "hello@frontierresearch.co"
+    }
+  ],
+  "dateModified": "2027-01-02",
+  "identifier": "https://www.npmjs.com/package/frontier-citations"
+}
