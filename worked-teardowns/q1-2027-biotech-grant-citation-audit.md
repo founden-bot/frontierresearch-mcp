@@ -55,4 +55,6 @@ Connect Frontier's remote MCP server (`https://frontierresearch.co/api/mcp`, 34 
 
 Visual SVG chart & RPubs report: [https://rpubs.com/FrontierResearch/q1-2027-biotech-citation-independence-audit](https://rpubs.com/FrontierResearch/q1-2027-biotech-citation-independence-audit)
 
+Zenodo permanent DataCite DOI (CC BY 4.0): [https://doi.org/10.5281/zenodo.25890026](https://zenodo.org/records/25890026)
+
 Raw machine-readable dataset: [`q1-2027-biotech-citation-independence.csv`](./q1-2027-biotech-citation-independence.csv).
