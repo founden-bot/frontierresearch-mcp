@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this scored biomedical breakthrough dataset or audit CLI, please cite Frontier as below."
+title: "2027 Scored Biotech, Biomedicine & Neuroscience Breakthroughs (Frontier Evidence Index)"
+version: "2027.1"
+date-released: "2027-01-02"
+license: "CC-BY-4.0"
+url: "https://frontierresearch.co/breakthroughs"
+repository-code: "https://github.com/founden-bot/frontierresearch-mcp/tree/main/biotech-evidence-2027"
+authors:
+  - name: "Frontier Research"
+    website: "https://frontierresearch.co"
+keywords:
+  - biotech
+  - biomedicine
+  - openalex
+  - scientific-literature
+  - evidence-synthesis
+  - replication-audit
+  - mcp-server
+  - nih-grant
