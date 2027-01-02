@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.frontierresearch/frontier",
-  "title": "Frontier: grant literature synthesis, claim diligence & citation verification",
-  "description": "Verify grant-deadline literature & NIH PMCIDs, .bib/.ris prior-art files, scientific claims, FWCI & h-index percentiles via OAuth 2.1 MCP.",
-  "version": "1.29.0",
+  "title": "Frontier: grant literature, claim diligence & citation checks",
+  "description": "Verify scientific claims, independent citations, NIH PMCIDs & h-index percentiles via MCP.",
+  "version": "1.32.1",
   "websiteUrl": "https://frontierresearch.co/assistants",
   "icons": [
     {
@@ -18,6 +18,23 @@
       "mimeType": "image/png",
       "sizes": [
         "1000x1000"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "frontier-citations",
+      "version": "1.32.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp",
+          "description": "Run the stdio-to-HTTP MCP bridge"
+        }
       ]
     }
   ],
