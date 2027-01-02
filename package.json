@@ -1,17 +1,26 @@
 {
   "name": "frontier-citations",
-  "version": "1.20.0",
-  "description": "Zero-dependency CLI & remote MCP server reference for live OpenAlex citation percentiles, ORCID impact checks, and CC BY 4.0 field benchmarks (frontierresearch.co).",
+  "version": "1.32.0",
+  "description": "Zero-dependency CLI and stdio MCP bridge for Frontier's live OpenAlex/ORCID independent citation audits, biotech claim diligence, h-index percentiles, and expert-witness vetting (frontierresearch.co).",
   "type": "module",
   "license": "MIT",
+  "author": "Frontier <hello@frontierresearch.co> (https://frontierresearch.co)",
   "homepage": "https://frontierresearch.co/assistants",
   "repository": {
     "type": "git",
     "url": "https://github.com/founden-bot/frontierresearch-mcp.git"
   },
+  "bugs": {
+    "url": "https://github.com/founden-bot/frontierresearch-mcp/issues"
+  },
   "bin": {
     "frontier-citations": "./bin/frontier-citations.mjs"
   },
+  "files": [
+    "bin/frontier-citations.mjs",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
@@ -23,6 +32,15 @@
     "fwci",
     "bibliometrics",
     "mcp",
-    "scientometrics"
+    "mcp-server",
+    "scientometrics",
+    "eb1a",
+    "niw",
+    "o1a",
+    "biotech-diligence",
+    "patent-prior-art",
+    "nih-grant",
+    "expert-witness",
+    "research-software"
   ]
 }
