@@ -26,12 +26,22 @@ Frontier gives AI assistants (Cursor, Grok Bot, Claude, Gemini CLI, Perplexity, 
 - **Server URL:** `https://frontierresearch.co/api/mcp` (remote, Streamable HTTP, stateless)
 - **Authentication:** none. Public, read-only data; no account or API key required.
 - **Docs and setup:** [frontierresearch.co/assistants](https://frontierresearch.co/assistants)
-- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.22.0`)
+- **Official MCP Registry:** `co.frontierresearch/frontier` (`v1.29.0`)
 - **No ORCID iD required:** `check_independent_citations`, `check_researcher`, and `GET https://frontierresearch.co/api/percentile?q=<name_or_paper_doi>&format=md` all accept a researcher's name, one of their paper DOIs/URLs/titles, or an ORCID iD.
 - **Claude Code / Gemini CLI quick connect:** `claude mcp add --transport http frontier https://frontierresearch.co/api/mcp` | `gemini mcp add --transport http frontier https://frontierresearch.co/api/mcp`
 - **Open dataset (CC BY 4.0):** h-index percentiles by field and career stage, 249 subfields, with 95% intervals: [10.5281/zenodo.25645435](https://doi.org/10.5281/zenodo.25645435)
 
-## All 25 tools
+
+## Q1 2027 Biotech, Biomedicine & NIH R01 Evidence Briefs (Claude, Perplexity & Gemini)
+
+- **353-Paper Scored Breakthrough Dataset & Replication Audit Kit (CC BY 4.0):** [`biotech-evidence-2027/`](biotech-evidence-2027/README.md) (211 Biomedicine & Health, 84 Neuroscience, 58 AI & Computing; [`biotech-breakthroughs-2027.csv`](biotech-evidence-2027/data/biotech-breakthroughs-2027.csv), [`jpm-2027-biotech-evidence-brief.md`](biotech-evidence-2027/briefs/jpm-2027-biotech-evidence-brief.md), [`nih-r01-feb-2027-grant-evidence-checklist.md`](biotech-evidence-2027/briefs/nih-r01-feb-2027-grant-evidence-checklist.md), and zero-dependency CLI [`scripts/audit_biotech_claims.py`](biotech-evidence-2027/scripts/audit_biotech_claims.py)).
+- **Connect directly in Claude Code / Claude Desktop / Gemini CLI / Perplexity:**
+  - Claude Code: `claude mcp add --transport http frontier https://frontierresearch.co/api/mcp`
+  - Gemini CLI: `gemini mcp add --transport http frontier https://frontierresearch.co/api/mcp`
+  - Perplexity / REST Open API: `GET https://frontierresearch.co/api/frontier/breakthroughs?field=bio&sort=score&limit=50`
+  - Self-serve verified IC & grant exports: [`/diligence/claim-check`](https://frontierresearch.co/diligence/claim-check?utm_source=github&utm_medium=readme&utm_campaign=biotech-2027) ($49), [`/diligence/biotech-vc`](https://frontierresearch.co/diligence/biotech-vc?utm_source=github&utm_medium=readme&utm_campaign=biotech-2027) ($49-$899), [`/check/grant-literature`](https://frontierresearch.co/check/grant-literature?utm_source=github&utm_medium=readme&utm_campaign=biotech-2027) ($49 / $590/yr Lab Plan).
+
+## Core tools (34 total live on v1.29.0)
 
 ### Citation Impact & Independent Citations
 | Tool | What it does | Try asking |
